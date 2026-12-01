@@ -42,5 +42,9 @@ class Solution:
         return islands
 
 
+##The time complexity is O(m times n), because each cell is processed at most once.
+##The worst-case space complexity is O(m times n) because of the BFS queue.
+
+
 
 
