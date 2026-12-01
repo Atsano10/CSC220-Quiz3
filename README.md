@@ -34,9 +34,8 @@
 
 **Link:** https://leetcode.com/problems/number-of-islands/
 
-- **Time Complexity:** O()
-- **Space Complexity:** O()
-
+- **Time Complexity:** 
+- **Space Complexity:** 
 ---
 
 ## Question 2: Depth-First Search (Ref: CLRS 22.3)
@@ -49,9 +48,8 @@
 
 **Link:** https://leetcode.com/problems/course-schedule-ii/
 
-- **Time Complexity:** O()
-- **Space Complexity:** O()
-
+- **Time Complexity:** O(V + E), where V is the number of courses and E is the number of prereqs.
+- **Space Complexity:** O(V + E), for the graph and queue.
 ---
 
 * Used AI for formatting the README using markdown and simple HTML code.
