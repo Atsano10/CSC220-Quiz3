@@ -1,4 +1,4 @@
-<h1 align="center">QUIZ 2: GRAPH ALGORITHMS SPRINT</h1>
+<h1 align="center">QUIZ 3: Searching</h1>
 
 <p align="center">
   <b>LeetCode Interview Prep</b><br>
@@ -10,52 +10,48 @@
 
 ---
 
-## Part 1: Solve BOTH Problems
+## Instructions
 
-**Time Limit:** 45 minutes
+**Format:** Groups of 3–4 students.
 
-**Format:** You must work in groups of 3–4. Working alone is not permitted.
+**Submission:**
 
-**Instructions:** Choose any programming language you like. Log in to LeetCode, write your solutions for **BOTH** problems below, and ensure they pass all test cases.
+1. Write working code.
+2. Upload the code to a public GitHub repository.
+3. Submit the Repository URL to Brightspace.
 
-### Problem 1: Min Cost to Connect All Points (LeetCode #1584)
-
-**Algorithm Focus:** Minimum Spanning Tree (Kruskal’s Algorithm)
-
-**Problem Statement:** You are given an array `points` representing integer coordinates of some points on a 2D-plane, where `points[i] = [xi, yi]`. The cost of connecting two points is the Manhattan distance between them. Return the minimum cost to make all points connected.
-
-**Link:** https://leetcode.com/problems/min-cost-to-connect-all-points/
-
-- **Time Complexity:** O(n^2 log n^2)
-- **Space Complexity:** O(n^2)
-
-### Problem 2: Find the City With the Smallest Number of Neighbors at a Threshold Distance (LeetCode #1334)
-
-**Algorithm Focus:** All-Pairs Shortest Path (Floyd-Warshall Algorithm)
-
-**Problem Statement:** There are `n` cities numbered from `0` to `n − 1`. Given the array `edges` where `edges[i] = [from, to, weight]` represents a bidirectional and weighted edge, and an integer `distanceThreshold`. Return the city with the smallest number of cities that are reachable through some path and whose distance is at most `distanceThreshold`. If there are multiple such cities, return the city with the greatest number.
-
-**Link:** https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighborsat-a-threshold-distance/
-
-- **Time Complexity:** O(n^3)
-- **Space Complexity:** O(n^2)
+**Presentation:** Select one person from the group to explain your approach (**Space Complexity**, **Time Complexity**, and **Logic**) in 2 minutes.
 
 ---
 
-## Part 2: Demo Time & Grading
+## Question 1: Breadth-First Search (Ref: CLRS 22.2)
 
-- At the end of the time limit, one person from your group will present for the entire group.
+### Problem: Number of Islands (LeetCode #200)
 
-**Presentation Format (2 Minutes Maximum):**
+**Concept:** Connected Components / BFS Traversal
 
-1. **Algorithms:** Tell the class which graph algorithm you used for each of the two problems.
-2. **Explain the code:** Briefly walk through your logic for ONE of the problems.
-3. **Live Demo:** Click “Submit” on LeetCode in front of me to prove your code compiles, runs, and passes all test cases.
+**Problem Statement:** Given an `m × n` 2D binary grid which represents a map of `'1'`s (land) and `'0'`s (water), return the number of islands. An island is surrounded by water and is formed by connecting adjacent lands horizontally or vertically.
 
-**Grading Rubric:**
+**Link:** https://leetcode.com/problems/number-of-islands/
 
-- **50%:** Live Demo (Code officially passes all LeetCode test cases).
-- **40%:** Explanation (Clearly explaining the graph algorithm used).
-- **10%:** GitHub link submitted to Brightspace with a README.
+- **Time Complexity:** O(m × n)
+- **Space Complexity:** O(min(m, n)) for the BFS queue
 
-* Used AI for formatting the readme using markdown and simple html code.
+---
+
+## Question 2: Depth-First Search (Ref: CLRS 22.3)
+
+### Problem: Course Schedule II (LeetCode #210)
+
+**Concept:** DFS / Topological Sort / Edge Classification
+
+**Problem Statement:** There are a total of `numCourses` courses you have to take. Some courses have prerequisites. Return the ordering of courses you should take to finish all courses. If there are multiple valid answers, return any of them. If it is impossible, return an empty array.
+
+**Link:** https://leetcode.com/problems/course-schedule-ii/
+
+- **Time Complexity:** O(V + E)
+- **Space Complexity:** O(V + E)
+
+---
+
+* Used AI for formatting the README using markdown and simple HTML code.
