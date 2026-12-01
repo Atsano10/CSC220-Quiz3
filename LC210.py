@@ -1,4 +1,6 @@
 # Course Schedule II - Leetcode #210
+# @author Apostolso
+
 from collections import defaultdict, deque
 
 class Solution(object):
