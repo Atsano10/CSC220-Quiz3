@@ -34,8 +34,8 @@
 
 **Link:** https://leetcode.com/problems/number-of-islands/
 
-- **Time Complexity:** 
-- **Space Complexity:** 
+- **Time Complexity:** O(m times n)
+- **Space Complexity:** O(m times n)
 ---
 
 ## Question 2: Depth-First Search (Ref: CLRS 22.3)
