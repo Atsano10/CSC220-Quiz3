@@ -34,8 +34,8 @@
 
 **Link:** https://leetcode.com/problems/number-of-islands/
 
-- **Time Complexity:** O(m × n)
-- **Space Complexity:** O(min(m, n)) for the BFS queue
+- **Time Complexity:** O()
+- **Space Complexity:** O()
 
 ---
 
@@ -49,8 +49,8 @@
 
 **Link:** https://leetcode.com/problems/course-schedule-ii/
 
-- **Time Complexity:** O(V + E)
-- **Space Complexity:** O(V + E)
+- **Time Complexity:** O()
+- **Space Complexity:** O()
 
 ---
 
