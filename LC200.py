@@ -41,9 +41,12 @@ class Solution:
         # Return the total number of islands
         return islands
 
-
-##The time complexity is O(m times n), because each cell is processed at most once.
-##The worst-case space complexity is O(m times n) because of the BFS queue.
+#Time Comlexity
+# The time complexity is O(m times n), because we scan every cell in the grid, and each land cell is visited at most once. 
+# For each land cell, we only check four neighboring cells.
+# Worst-case space complexity 
+# The worst-case space complexity is O(m times n), because the BFS queue may need to store many land cells. 
+# We do not need a separate visited array because we modify the original grid.
 
 
 
