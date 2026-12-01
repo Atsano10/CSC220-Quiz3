@@ -27,15 +27,20 @@ class Solution:
                     for dx, dy in directions:
                         nx = x + dx
                         ny = y + dy
-
+                        
+                        # Check boundaries and unvisited land
                         if (
                             0 <= nx < rows
                             and 0 <= ny < cols
                             and grid[nx][ny] == "1"
                         ):
-                            # Mark on enqueue to prevent duplicate entries.
+                            # Mark as visited and add to the queue
                             grid[nx][ny] = "0"
                             queue.append((nx, ny))
-
+                            
+        # Return the total number of islands
         return islands
+
+
+
 
